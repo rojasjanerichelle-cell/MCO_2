@@ -4,91 +4,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Richelle Jane | My Portfolio</title>
+    <title>My Portfolio | Richelle Jane</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <nav class="navbar">
-        <h2 class="logo">My Portfolio ♡</h2>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#activities">Activities</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">My Portfolio ♡</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<section id="home" class="hero">
-    <div class="hero-content">
-        <p class="welcome">WELCOME TO MY PERSONAL PORTFOLIO</p>
-        <h1>Hello, I'm <span>Richelle Jane!</span></h1>
-        <h3>Computer Science Student</h3>
-        <p>Explore my academic activities, projects,
-        and learning journey.</p>
-        <a href="#activities" class="btn">Explore My Activities ♡</a>
-    </div>
-</section>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PERSONAL PORTFOLIO</p>
+            <h1>Hello, I'm <span>Richelle Jane!</span></h1>
+            <h3>Computer Science Student</h3>
+            <p>
+                Welcome to my little corner of the internet!
+                Here, you can explore my school activities,
+                projects, and learning journey.
+            </p>
+            <a href="#activities" class="btn">Explore My Works ♡</a>
+        </div>
+    </section>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>
-        Hi! I'm Richelle Jane, a Computer Science student
-        who loves singing, cooking, and exploring new things.
-        I'm continuously learning and improving my programming skills.
-    </p>
-</section>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hi! I'm Richelle Jane, a Computer Science student
+            who loves singing, cooking, and exploring new things.
+            I'm continuously learning and improving my
+            programming skills through different activities
+            and projects.
+        </p>
+    </section>
 
-<section id="skills">
-    <h2>My Skills</h2>
-    <div class="skills-container">
-        <div class="skill">HTML</div>
-        <div class="skill">CSS</div>
-        <div class="skill">JavaScript</div>
-        <div class="skill">Python</div>
-        <div class="skill">Java</div>
-        <div class="skill">React Native</div>
-    </div>
-</section>
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">React Native</div>
+        </div>
+    </section>
 
-<section id="activities">
-    <h2>My Activities & Projects</h2>
-    <p class="section-description">
-        Click an activity to explore my work.
-    </p>
+    <section id="activities">
+        <h2>My Activities & Projects</h2>
+        <p class="section-description">
+            A collection of my academic activities and projects.
+        </p>
 
-    <button class="btn add-btn" onclick="showForm()">
-        + Add New Activity
-    </button>
+        <div class="activity-container">
 
-    <div id="activityForm" class="activity-form hidden">
-        <h3>Add Your Activity</h3>
-        <input id="title" placeholder="Activity title">
-        <input id="subject" placeholder="Subject / Course">
-        <textarea id="description" placeholder="Activity description"></textarea>
-        <input id="image" placeholder="Image filename (optional)">
-        <input id="link" placeholder="Project or GitHub link (optional)">
-        <button class="btn" onclick="addActivity()">Save Activity</button>
-        <button class="cancel-btn" onclick="showForm()">Cancel</button>
-    </div>
+            <div class="activity-card">
+                <h3>Activity 1</h3>
+                <p>Food Ordering System</p>
+                <span>Python / JavaScript</span>
+            </div>
 
-    <div id="activityContainer" class="activity-container"></div>
-</section>
+            <div class="activity-card">
+                <h3>Activity 2</h3>
+                <p>Morse Code Lexical Analyzer</p>
+                <span>Java</span>
+            </div>
 
-<section id="contact">
-    <h2>Contact Me</h2>
-    <p>Thank you for visiting my portfolio! ♡</p>
-    <a href="https://github.com/rojasjanerichelle-cell"
-       target="_blank" class="btn">Visit My GitHub</a>
-</section>
+            <div class="activity-card">
+                <h3>Activity 3</h3>
+                <p>Student Dashboard</p>
+                <span>React Native</span>
+            </div>
 
-<footer>
-    <p>© 2026 Richelle Jane | Made with ♡ and baby blue</p>
-</footer>
+            <div class="activity-card">
+                <h3>Activity 4</h3>
+                <p>Persistent To-Do App</p>
+                <span>React Native</span>
+            </div>
 
-<script src="script.js"></script>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Thank you for visiting my portfolio! ♡</p>
+        <a href="https://github.com/rojasjanerichelle-cell"
+           target="_blank" class="btn">
+           Visit My GitHub
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Richelle Jane | Made with ♡ and baby blue</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
