@@ -187,3 +187,67 @@ footer {
         font-size: 34px;
     }
 }
+
+
+.add-btn {
+    border: none;
+    cursor: pointer;
+    margin: 25px 0;
+    font-size: 14px;
+}
+
+.activity-card {
+    cursor: pointer;
+    text-align: left;
+}
+
+.activity-card button {
+    margin-top: 18px;
+    border: none;
+    cursor: pointer;
+}
+
+.activity-form {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(100, 160, 200, 0.12);
+}
+
+.activity-form input,
+.activity-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #DCEEFF;
+    border-radius: 10px;
+    font-family: inherit;
+}
+
+.activity-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.hidden {
+    display: none;
+}
+
+.cancel-btn {
+    padding: 13px 20px;
+    border: none;
+    background: #DCEEFF;
+    color: #456681;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.activity-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}

@@ -1,5 +1,111 @@
 
-// Welcome message when the website loads
-window.addEventListener("load", function () {
-    console.log("Welcome to Richelle's Portfolio!");
-});
+let activities = [
+    {
+        title: "Food Ordering System",
+        subject: "Computer Programming",
+        description: "A food ordering application created using Python and JavaScript.",
+        image: "",
+        link: "https://github.com/rojasjanerichelle-cell/MCO"
+    },
+    {
+        title: "Morse Code Lexical Analyzer",
+        subject: "Advanced Computer Programming",
+        description: "A Java project that analyzes Morse code using lexical analysis concepts.",
+        image: "",
+        link: ""
+    },
+    {
+        title: "Student Dashboard",
+        subject: "React Native",
+        description: "A multi-tab student dashboard that shares information using Context API.",
+        image: "",
+        link: ""
+    },
+    {
+        title: "Persistent To-Do App",
+        subject: "React Native",
+        description: "A task management application with persistent data storage.",
+        image: "",
+        link: ""
+    }
+];
+
+function displayActivities() {
+    const container = document.getElementById("activityContainer");
+    container.innerHTML = "";
+
+    activities.forEach((activity, index) => {
+        const card = document.createElement("div");
+        card.className = "activity-card";
+
+        card.innerHTML = `
+            ${activity.image ? `<img src="${escapeHTML(activity.image)}" alt="Activity screenshot">` : ""}
+            <h3>${escapeHTML(activity.title)}</h3>
+            <p>${escapeHTML(activity.subject)}</p>
+            <span>${escapeHTML(activity.description)}</span>
+            <br>
+            <button class="btn" onclick="viewActivity(${index})">
+                View Activity →
+            </button>
+        `;
+
+        container.appendChild(card);
+    });
+}
+
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]);
+}
+
+function viewActivity(index) {
+    const activity = activities[index];
+
+    const details = document.createElement("div");
+    details.className = "activity-form";
+    details.innerHTML = `
+        <h2>${escapeHTML(activity.title)}</h2>
+        <h4>${escapeHTML(activity.subject)}</h4>
+        <p>${escapeHTML(activity.description)}</p>
+        ${activity.image ? `<img src="${escapeHTML(activity.image)}" alt="Activity screenshot" style="width:100%; margin:15px 0; border-radius:12px;">` : ""}
+        ${activity.link ? `<p><a href="${escapeHTML(activity.link)}" target="_blank" rel="noopener noreferrer">View Project / GitHub</a></p>` : ""}
+        <button class="btn" onclick="this.parentElement.remove()">Close</button>
+    `;
+
+    document.getElementById("activityContainer").appendChild(details);
+}
+
+function showForm() {
+    document.getElementById("activityForm").classList.toggle("hidden");
+}
+
+function addActivity() {
+    const title = document.getElementById("title").value.trim();
+    const subject = document.getElementById("subject").value.trim();
+    const description = document.getElementById("description").value.trim();
+    const image = document.getElementById("image").value.trim();
+    const link = document.getElementById("link").value.trim();
+
+    if (!title || !subject || !description) {
+        alert("Please fill in the title, subject, and description.");
+        return;
+    }
+
+    activities.push({ title, subject, description, image, link });
+
+    displayActivities();
+
+    document.getElementById("activityForm").classList.add("hidden");
+
+    document.querySelectorAll("#activityForm input, #activityForm textarea")
+        .forEach(input => input.value = "");
+
+    alert("Activity added successfully!");
+}
+
+displayActivities();
