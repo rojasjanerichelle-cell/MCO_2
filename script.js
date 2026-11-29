@@ -30,6 +30,7 @@ let activities = [
     }
 ];
 
+
 function displayActivities() {
     const container = document.getElementById("activityContainer");
     container.innerHTML = "";
@@ -43,15 +44,34 @@ function displayActivities() {
             <h3>${escapeHTML(activity.title)}</h3>
             <p>${escapeHTML(activity.subject)}</p>
             <span>${escapeHTML(activity.description)}</span>
-            <br>
-            <button class="btn" onclick="viewActivity(${index})">
-                View Activity →
-            </button>
+
+            <div class="activity-buttons">
+                <button class="btn" onclick="viewActivity(${index})">
+                    View Activity →
+                </button>
+
+                <button class="delete-btn" onclick="deleteActivity(${index})">
+                    Delete
+                </button>
+            </div>
         `;
 
         container.appendChild(card);
     });
 }
+
+function deleteActivity(index) {
+    const confirmDelete = confirm(
+        "Are you sure you want to delete this activity?"
+    );
+
+    if (confirmDelete) {
+        activities.splice(index, 1);
+        displayActivities();
+        alert("Activity deleted successfully!");
+    }
+}
+
 
 function escapeHTML(value) {
     return String(value).replace(/[&<>"']/g, char => ({
