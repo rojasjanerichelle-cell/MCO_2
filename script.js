@@ -5,7 +5,7 @@ let activities = [
         subject: "Computer Programming",
         description: "A food ordering application created using Python and JavaScript.",
         image: "",
-        link: "https://github.com/rojasjanerichelle-cell/MCO"
+        link: ""
     },
     {
         title: "Morse Code Lexical Analyzer",
