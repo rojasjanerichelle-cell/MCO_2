@@ -73,6 +73,25 @@ function deleteActivity(index) {
 }
 
 
+function clearAllActivities() {
+
+    if (activities.length === 0) {
+        alert("There are no activities to clear.");
+        return;
+    }
+
+    const confirmClear = confirm(
+        "Are you sure you want to delete ALL activities? This action cannot be undone."
+    );
+
+    if (confirmClear) {
+        activities = [];
+        displayActivities();
+        alert("All activities have been cleared!");
+    }
+}
+
+
 function escapeHTML(value) {
     return String(value).replace(/[&<>"']/g, char => ({
         "&": "&amp;",
