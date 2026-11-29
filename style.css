@@ -334,3 +334,71 @@ footer {
         padding: 55px 7%;
     }
 }
+
+
+/* CONTACT SECTION */
+#contact {
+    background: #F7FAFE;
+}
+
+.contact-description {
+    color: #718397;
+    max-width: 600px;
+    margin: 0 auto 35px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.contact-card {
+    background: #FFFFFF;
+    border: 1px solid #E1EAF3;
+    border-radius: 10px;
+    padding: 28px 20px;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(65, 109, 150, 0.10);
+}
+
+.contact-icon {
+    width: 45px;
+    height: 45px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E7F2FB;
+    color: #416D96;
+    border-radius: 8px;
+    font-size: 23px;
+}
+
+.contact-card h3 {
+    color: #416D96;
+    margin-bottom: 8px;
+}
+
+.contact-card p {
+    font-size: 13px;
+    color: #718397;
+    margin-bottom: 15px;
+}
+
+.contact-card a {
+    color: #639AC6;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-card a:hover {
+    color: #416D96;
+}
