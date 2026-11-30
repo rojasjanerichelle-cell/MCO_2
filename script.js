@@ -122,6 +122,7 @@ function viewActivity(index) {
 function showForm() {
     document.getElementById("activityForm").classList.toggle("hidden");
 }
+}
 
 function addActivity() {
     const title = document.getElementById("title").value.trim();
