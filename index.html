@@ -22,15 +22,47 @@
     </nav>
 </header>
 
-<section id="home" class="hero">
-    <div class="hero-content">
-        <p class="welcome">WELCOME TO MY PERSONAL PORTFOLIO</p>
-        <h1>Hello, I'm <span>Richelle Jane!</span></h1>
+<section id="home" class="home-section">
+
+    <div class="home-content">
+        <p class="home-greeting">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hello, I'm <span>Richelle Jane Rojas</span></h1>
+
         <h3>Computer Science Student</h3>
-        <p>Explore my academic activities, projects,
-        and learning journey.</p>
-        <a href="#activities" class="btn">Explore My Activities ♡</a>
+
+        <p>
+            I am passionate about learning new technologies,
+            exploring creativity, and improving my programming skills.
+        </p>
+
+        <a href="#activities" class="home-btn">
+            Explore My Activities
+        </a>
     </div>
+
+    <div class="home-image-container">
+
+        <div class="image-placeholder" id="imagePlaceholder">
+            <span>RJ</span>
+            <p>Your Photo Here</p>
+        </div>
+
+        <img id="profileImage" alt="My Profile Picture" hidden>
+
+        <label for="imageInput" class="change-photo-btn">
+            Change Photo
+        </label>
+
+        <input
+            type="file"
+            id="imageInput"
+            accept="image/*"
+            hidden
+        >
+
+    </div>
+
 </section>
 
 <section id="about">
