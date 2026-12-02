@@ -402,3 +402,124 @@ footer {
 .contact-card a:hover {
     color: #416D96;
 }
+
+/* HOMEPAGE */
+.home-section {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 80px 10%;
+    background: #F0F6FC;
+    text-align: left;
+}
+
+.home-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.home-greeting {
+    color: #639AC6;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.home-content h1 {
+    color: #416D96;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.home-content h1 span {
+    color: #639AC6;
+}
+
+.home-content h3 {
+    color: #416D96;
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    color: #718397;
+    line-height: 1.8;
+}
+
+.home-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 24px;
+    background: #639AC6;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.home-image-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.home-image-container img,
+.image-placeholder {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 7px solid white;
+    box-shadow: 0 8px 25px rgba(65, 109, 150, 0.15);
+}
+
+.image-placeholder {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #DCEBFA;
+    color: #416D96;
+}
+
+.image-placeholder span {
+    font-size: 65px;
+    font-weight: bold;
+}
+
+.image-placeholder p {
+    color: #416D96;
+}
+
+.change-photo-btn {
+    background: #639AC6;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.change-photo-btn:hover {
+    background: #416D96;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .home-section {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 7%;
+    }
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+    .home-image-container img,
+    .image-placeholder {
+        width: 220px;
+        height: 220px;
+    }
+}
