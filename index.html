@@ -43,25 +43,24 @@
 
     <div class="home-image-container">
 
-        <div class="image-placeholder" id="imagePlaceholder">
-            <span>RJ</span>
-            <p>Your Photo Here</p>
-        </div>
+    <img
+        id="profileImage"
+        src="images/profile.jpg"
+        alt="My Profile Picture"
+    >
 
-        <img id="profileImage" alt="My Profile Picture" hidden>
+    <label for="imageInput" class="change-photo-btn">
+        Change Photo
+    </label>
 
-        <label for="imageInput" class="change-photo-btn">
-            Change Photo
-        </label>
+    <input
+        type="file"
+        id="imageInput"
+        accept="image/*"
+        hidden
+    >
 
-        <input
-            type="file"
-            id="imageInput"
-            accept="image/*"
-            hidden
-        >
-
-    </div>
+</div>
 
 </section>
 
@@ -101,7 +100,6 @@
         <input id="title" placeholder="Activity title">
         <input id="subject" placeholder="Subject / Course">
         <textarea id="description" placeholder="Activity description"></textarea>
-        <input id="image" placeholder="Image filename (optional)">
         <input id="link" placeholder="Project or GitHub link (optional)">
         <button class="btn" onclick="addActivity()">Save Activity</button>
         <button class="cancel-btn" onclick="showForm()">Cancel</button>

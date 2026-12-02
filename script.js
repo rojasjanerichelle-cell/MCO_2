@@ -148,3 +148,46 @@ function addActivity() {
 }
 
 displayActivities();
+
+// CHANGE AND SAVE PROFILE PICTURE
+
+const imageInput = document.getElementById("imageInput");
+const profileImage = document.getElementById("profileImage");
+const imagePlaceholder = document.getElementById("imagePlaceholder");
+
+// Load saved picture
+const savedPhoto = localStorage.getItem("portfolioProfileImage");
+
+if (savedPhoto) {
+    profileImage.src = savedPhoto;
+    profileImage.hidden = false;
+    imagePlaceholder.hidden = true;
+}
+
+// Change picture
+imageInput.addEventListener("change", function () {
+
+    const file = this.files[0];
+
+    if (file && file.type.startsWith("image/")) {
+
+        const reader = new FileReader();
+
+        reader.onload = function (event) {
+
+            const imageData = event.target.result;
+
+            profileImage.src = imageData;
+            profileImage.hidden = false;
+            imagePlaceholder.hidden = true;
+
+            localStorage.setItem(
+                "portfolioProfileImage",
+                imageData
+            );
+        };
+
+        reader.readAsDataURL(file);
+    }
+
+});
