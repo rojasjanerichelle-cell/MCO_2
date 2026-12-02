@@ -523,11 +523,3 @@ footer {
         height: 220px;
     }
 }
-#profileImage {
-    width: 280px;
-    height: 280px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 7px solid white;
-    box-shadow: 0 8px 25px rgba(65, 109, 150, 0.15);
-}
